@@ -1,0 +1,102 @@
+{
+ "drawing": "Consoles/1990-1999/920477/1992 - 920477-04-012 - EQUIPMENT LAYOUT - DRN PA - ENG PA - ISS 1.png",
+ "version": 1,
+ "trace": "_traces/85bfec934e65c7ad.svg",
+ "sheet": {
+  "number": "B 920477-04-012",
+  "title": "EQUIPMENT LAYOUT",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": false,
+  "rotate": 0,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 7.3, 431.9, 294.7],
+ "outlines": {
+  "line": {"rings": 178, "straight": {"n": 3679, "mm": 11609.4}, "curved": {"n": 384, "mm": 591.3}},
+  "text": {"rings": 191, "straight": {"n": 1543, "mm": 1933.8}, "curved": {"n": 466, "mm": 751.9}},
+  "tb": {"rings": 9, "straight": {"n": 125, "mm": 276.3}, "curved": {"n": 12, "mm": 19.4}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [151.6, 160.2, 207.5, 186.8], "w": 55.9, "h": 26.6, "from": "ring"},
+  {"mm": [208.8, 159.5, 265.3, 186.3], "w": 56.6, "h": 26.8, "from": "ring"},
+  {"mm": [240.5, 172.9, 261.5, 182.4], "w": 20.9, "h": 9.5, "from": "ring"},
+  {"mm": [151.1, 118.5, 207.3, 153.7], "w": 56.1, "h": 35.2, "from": "ring", "words": ["TB", "TB"]},
+  {"mm": [208.6, 117.7, 265.1, 153.1], "w": 56.6, "h": 35.4, "from": "ring", "words": ["M2o7", "TB", "CArD"]},
+  {"mm": [157.2, 125.3, 163.6, 148.5], "w": 6.4, "h": 23.3, "from": "ring"},
+  {"mm": [213.1, 124.1, 220.9, 148.5], "w": 7.8, "h": 24.4, "from": "ring"},
+  {"mm": [169.9, 125.4, 176.1, 148.3], "w": 6.2, "h": 22.9, "from": "ring", "words": ["TB"]},
+  {"mm": [182.0, 125.2, 188.0, 148.1], "w": 6.0, "h": 22.9, "from": "ring", "words": ["TB"]},
+  {"mm": [195.4, 125.2, 201.2, 148.1], "w": 5.8, "h": 22.9, "from": "ring"},
+  {"mm": [226.3, 125.0, 233.0, 147.7], "w": 6.7, "h": 22.7, "from": "ring", "words": ["TB"]},
+  {"mm": [248.9, 124.6, 261.7, 147.5], "w": 12.7, "h": 22.8, "from": "ring", "words": ["M2o7", "CArD"]},
+  {"mm": [334.6, 73.6, 347.4, 79.5], "w": 12.7, "h": 5.8, "from": "ring", "in_title_block": true},
+  {"mm": [348.2, 73.4, 361.0, 79.2], "w": 12.7, "h": 5.8, "from": "ring", "in_title_block": true},
+  {"mm": [361.6, 72.8, 426.6, 79.2], "w": 65.0, "h": 6.5, "from": "ring", "words": ["REVISION"], "in_title_block": true},
+  {"mm": [301.4, 42.1, 333.8, 48.5], "w": 32.4, "h": 6.4, "from": "ring", "words": ["ENG_", "PA"], "in_title_block": true},
+  {"mm": [301.2, 28.9, 333.6, 35.0], "w": 32.4, "h": 6.0, "from": "ring", "words": ["APP:"], "in_title_block": true},
+  {"mm": [301.0, 15.8, 333.6, 28.3], "w": 32.6, "h": 12.5, "from": "ring", "words": ["SCALE"], "in_title_block": true},
+  {"mm": [334.2, 15.8, 347.0, 28.1], "w": 12.7, "h": 12.3, "from": "ring", "in_title_block": true},
+  {"mm": [347.6, 14.9, 413.0, 27.9], "w": 65.4, "h": 13.0, "from": "ring", "words": ["920477-04-012"]}
+ ],
+ "text": {
+  "words": 31,
+  "lines": [
+   {"mm": [170.6, 255.6, 212.0, 262.1], "text": "EQUiPMENT"},
+   {"mm": [215.0, 254.3, 240.7, 262.2], "text": "LAYe4T"},
+   {"mm": [169.7, 138.2, 187.6, 142.5], "text": "TB TB"},
+   {"mm": [226.5, 136.7, 232.3, 141.0], "text": "TB"},
+   {"mm": [249.6, 137.7, 261.0, 142.5], "text": "M2o7"},
+   {"mm": [249.1, 131.7, 261.0, 136.5], "text": "CArD"},
+   {"mm": [152.0, 106.4, 180.9, 113.9], "text": "CenseLe"},
+   {"mm": [231.9, 106.4, 260.4, 111.7], "text": "TERMiNAL"},
+   {"mm": [174.7, 98.9, 246.3, 104.8], "text": "Bleck Reer LAxeut"},
+   {"mm": [334.9, 74.1, 360.3, 78.9], "text": "ISSUE DATE"},
+   {"mm": [147.7, 70.0, 248.9, 77.4], "text": "NoTe Deors FACE REAC OF"},
+   {"mm": [385.2, 73.4, 404.6, 78.2], "text": "REVISION"},
+   {"mm": [310.9, 59.2, 431.8, 67.8], "text": "WBS WARD-BECK SYBTEME"},
+   {"mm": [302.5, 49.7, 312.2, 54.0], "text": "DRN,"},
+   {"mm": [316.3, 48.4, 327.7, 54.8], "text": "PA"},
+   {"mm": [302.0, 41.7, 326.2, 48.0], "text": "ENG_ PA"},
+   {"mm": [302.0, 36.3, 312.2, 41.8], "text": "CKD."},
+   {"mm": [349.3, 36.5, 425.1, 43.4], "text": "Equipment LAYOUT"},
+   {"mm": [302.0, 29.8, 311.1, 34.6], "text": "APP:"},
+   {"mm": [310.0, 23.7, 324.1, 28.5], "text": "SCALE"},
+   {"mm": [420.1, 22.2, 431.6, 27.0], "text": "ISSUE"},
+   {"mm": [351.1, 17.1, 411.5, 25.5], "text": "920477-04-012"}
+  ],
+  "scale": null
+ },
+ "title_block": {
+  "mm": [293.4, 16.0, 431.8, 84.9],
+  "from": "title-block words (training set)",
+  "text": [
+   "ISSUE DATE",
+   "REVISION",
+   "WBS WARD-BECK SYBTEME",
+   "DRN,",
+   "PA",
+   "ENG_ PA",
+   "CKD.",
+   "Equipment LAYOUT",
+   "APP:",
+   "SCALE",
+   "ISSUE",
+   "920477-04-012"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout B 920477-04-012, size B 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–432 mm across, 7–295 mm up",
+  "- **Outlines:** line 178 rings, 3,679 straight (11,609 mm) / 384 curved (591 mm); text 191 rings, 1,543 straight (1,934 mm) / 466 curved (752 mm); tb 9 rings, 125 straight (276 mm) / 12 curved (19.4 mm)",
+  "- **Closed boxes:** 20 (7 in the title block); named: TB TB; M2o7 TB CArD; TB; TB; TB; M2o7 CArD; 920477-04-012",
+  "- **Words (OCR):** 31 in 22 lines: EQUiPMENT · LAYe4T · TB TB · TB · M2o7 · CArD · CenseLe · TERMiNAL · Bleck Reer LAxeut · ISSUE DATE · NoTe Deors FACE REAC OF · REVISION",
+  "- **Title block:** (293, 16)–(432, 85) mm: ISSUE DATE · REVISION · WBS WARD-BECK SYBTEME · DRN, · PA · ENG_ PA · CKD. · Equipment LAYOUT · APP: · SCALE · ISSUE · 920477-04-012"
+ ]
+}
